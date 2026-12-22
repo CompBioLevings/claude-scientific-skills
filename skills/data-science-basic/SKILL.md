@@ -1,6 +1,8 @@
 ---
 name: data-science-basic
 description: Statistical analysis strategies and data exploration techniques
+metadata:
+  version: "1.0"
 ---
 
 # Data Science for Scientific Discovery
