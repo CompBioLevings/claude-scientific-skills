@@ -21,3 +21,6 @@ research/
 skills-lock.json
 
 uv.lock
+
+# Local notes, not shared
+ignore/
